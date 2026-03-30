@@ -1,0 +1,8 @@
+# For this homework no external libraries are required.
+# The script relies only on Python standard library modules:
+# - argparse
+# - asyncio
+# - logging
+# - shutil
+# - pathlib
+
